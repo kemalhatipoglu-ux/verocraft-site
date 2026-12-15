@@ -3,298 +3,833 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VeroCraft Digital | High-Converting Websites & Visual Campaigns</title>
-  <meta name="description" content="We help local businesses in the US and UK turn visitors into booked clients with modern websites, studio-grade brand visuals, and short-form video ads." />
+  <title>VeroCraft Digital | High-Converting Websites &amp; Visual Campaigns</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: 'Inter', sans-serif; }
-    h1, h2, h3, .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
   </style>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500 selection:text-white">
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-amber-400 selection:text-slate-950">
 
-  <!-- Üst Menü -->
-  <header class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2.5">
-        <span class="w-8 h-8 rounded-lg bg-sky-500 text-slate-950 font-display font-extrabold flex items-center justify-center text-sm">VC</span>
-        <span class="font-display font-bold text-lg tracking-tight text-white">VeroCraft Digital</span>
-      </a>
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-        <a href="#services" class="hover:text-white transition">Services</a>
-        <a href="#process" class="hover:text-white transition">How It Works</a>
-        <a href="#packages" class="hover:text-white transition">Packages</a>
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+
+      <!-- Left: Language Switcher (Top-Left Corner) + Brand -->
+      <div class="flex items-center gap-3 sm:gap-5">
+        <!-- EN / TR Switcher -->
+        <div class="inline-flex items-center rounded-lg bg-slate-900 border border-slate-800 p-0.5 text-xs font-semibold" role="group" aria-label="Language selector">
+          <button
+            id="btn-en"
+            type="button"
+            onclick="setLanguage('en')"
+            class="px-2.5 py-1 rounded-md transition bg-amber-400 text-slate-950"
+          >
+            EN
+          </button>
+          <button
+            id="btn-tr"
+            type="button"
+            onclick="setLanguage('tr')"
+            class="px-2.5 py-1 rounded-md transition text-slate-400 hover:text-white"
+          >
+            TR
+          </button>
+        </div>
+
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2.5 font-bold tracking-tight text-white">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-amber-400 text-slate-950 font-extrabold text-sm">
+            VC
+          </span>
+          <span class="text-base sm:text-lg">VeroCraft Digital</span>
+        </a>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#services" data-i18n="nav_services" class="hover:text-amber-400 transition">Services</a>
+        <a href="#portfolio" data-i18n="nav_portfolio" class="hover:text-amber-400 transition">Showcase</a>
+        <a href="#how-it-works" data-i18n="nav_how" class="hover:text-amber-400 transition">How It Works</a>
+        <a href="#packages" data-i18n="nav_packages" class="hover:text-amber-400 transition">Packages</a>
       </nav>
-      <a href="#contact" class="bg-sky-500 hover:bg-sky-400 text-slate-950 text-sm font-semibold px-4 py-2 rounded-lg transition">
+
+      <!-- CTA -->
+      <a
+        href="#contact"
+        data-i18n="nav_cta"
+        class="inline-flex items-center justify-center rounded-lg bg-amber-400 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-950 hover:bg-amber-300 transition whitespace-nowrap"
+      >
         Request Free Concept
       </a>
     </div>
   </header>
 
-  <!-- Hero Bölümü -->
-  <section class="relative overflow-hidden pt-20 pb-24 sm:pt-28 sm:pb-32">
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-sky-900/25 via-slate-950 to-slate-950 pointer-events-none"></div>
-    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 text-center">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-medium text-sky-400 mb-6">
-        Serving Local & Boutique Businesses Across the US & UK
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-16 pb-20 sm:pt-24 sm:pb-28">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-amber-500/10 via-slate-950 to-slate-950"></div>
+    <div class="relative max-w-5xl mx-auto px-6 text-center">
+      <div id="hero-badge-wrap" class="inline-flex items-center gap-2 rounded-full border border-amber-400/25 bg-amber-400/10 px-4 py-1.5 text-xs font-semibold text-amber-300 mb-6">
+        <span class="h-1.5 w-1.5 rounded-full bg-amber-400"></span>
+        <span data-i18n="hero_badge">Serving Local &amp; Boutique Businesses Across the US &amp; UK</span>
       </div>
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight text-white leading-tight mb-6">
-        Modern Websites & Studio-Grade Visuals Built to Book More Clients.
+
+      <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
+        Modern Websites &amp; Studio-Grade Visuals Built to Book More Clients.
       </h1>
-      <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+
+      <p data-i18n="hero_subtitle" class="mt-6 max-w-2xl mx-auto text-base sm:text-lg text-slate-400 leading-relaxed">
         Outdated websites and weak product photos quietly cost you leads every day. We design high-converting storefronts and scroll-stopping video ads—delivered in days, not months.
       </p>
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#contact" class="w-full sm:w-auto bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold px-7 py-3.5 rounded-xl transition">
+
+      <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="#contact"
+          data-i18n="hero_cta_primary"
+          class="w-full sm:w-auto inline-flex items-center justify-center rounded-xl bg-amber-400 px-7 py-3.5 text-sm sm:text-base font-bold text-slate-950 hover:bg-amber-300 transition shadow-lg shadow-amber-500/20"
+        >
           Get a Free Homepage Concept
         </a>
-        <a href="#packages" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-medium px-7 py-3.5 rounded-xl border border-slate-800 transition">
+        <a
+          href="#packages"
+          data-i18n="hero_cta_secondary"
+          class="w-full sm:w-auto inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900/70 px-7 py-3.5 text-sm sm:text-base font-semibold text-white hover:border-slate-500 transition"
+        >
           View Packages
         </a>
       </div>
-      <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-4 max-w-xl mx-auto text-xs sm:text-sm text-slate-400">
-        <div><strong class="block text-white text-base sm:text-lg font-display">48-Hour</strong>Concept Turnaround</div>
-        <div><strong class="block text-white text-base sm:text-lg font-display">Zero</strong>Camera Crew Costs</div>
-        <div><strong class="block text-white text-base sm:text-lg font-display">100%</strong>Mobile-First Design</div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Hizmetler -->
-  <section id="services" class="py-20 bg-slate-900/50 border-y border-slate-800/60">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="max-w-2xl mb-14">
-        <h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-4">Everything Your Digital Storefront Needs</h2>
-        <p class="text-slate-400">No bloated agency retainers. Just fast, measurable upgrades to how customers see your brand online.</p>
-      </div>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center font-display font-bold mb-5">01</div>
-          <h3 class="text-xl font-display font-bold text-white mb-3">Conversion-Focused Websites</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">Clean, fast-loading, mobile-ready landing pages engineered to turn local Google & social traffic into phone calls and quote requests.</p>
+      <!-- 3 Highlights -->
+      <div class="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+          <div data-i18n="stat_1_val" class="text-2xl font-extrabold text-amber-400">48-Hour</div>
+          <div data-i18n="stat_1_lbl" class="mt-1 text-sm text-slate-300 font-medium">Concept Turnaround</div>
         </div>
-        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center font-display font-bold mb-5">02</div>
-          <h3 class="text-xl font-display font-bold text-white mb-3">Studio-Grade Brand Visuals</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">We transform existing product or project photos into clean, editorial-quality campaign imagery without expensive studio shoots.</p>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+          <div data-i18n="stat_2_val" class="text-2xl font-extrabold text-amber-400">Zero</div>
+          <div data-i18n="stat_2_lbl" class="mt-1 text-sm text-slate-300 font-medium">Camera Crew Costs</div>
         </div>
-        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center font-display font-bold mb-5">03</div>
-          <h3 class="text-xl font-display font-bold text-white mb-3">Short-Form Video Ads</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">Scroll-stopping vertical video commercials tailored for Instagram Reels, TikTok, and Meta Ads to keep your pipeline full.</p>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+          <div data-i18n="stat_3_val" class="text-2xl font-extrabold text-amber-400">100%</div>
+          <div data-i18n="stat_3_lbl" class="mt-1 text-sm text-slate-300 font-medium">Mobile-First Design</div>
         </div>
       </div>
     </div>
   </section>
 
-<!-- Portfolio / Before & After Showcase Section -->
-<section id="portfolio" class="py-20 bg-slate-950 text-white">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="text-center max-w-2xl mx-auto mb-14">
-      <span class="text-xs font-semibold tracking-widest uppercase text-amber-400">
-        AI Visuals &amp; Remodel Showcase
-      </span>
-      <h2 class="mt-3 text-3xl md:text-4xl font-bold tracking-tight">
-        See the Transformation Before You Build
-      </h2>
-      <p class="mt-4 text-slate-400 text-base md:text-lg">
-        We turn outdated project photos into high-converting before &amp; after showcases that win high-ticket kitchen and bathroom leads.
-      </p>
-    </div>
+  <!-- Services Section -->
+  <section id="services" class="py-20 border-t border-slate-900 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 data-i18n="services_title" class="text-3xl md:text-4xl font-bold tracking-tight text-white">
+          Everything Your Digital Storefront Needs
+        </h2>
+        <p data-i18n="services_subtitle" class="mt-4 text-slate-400 text-base md:text-lg">
+          No bloated agency retainers. Just fast, measurable upgrades to how customers see your brand online.
+        </p>
+      </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-      <!-- Card 1: Kitchen Remodel 1 -->
-      <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-400/50 transition">
-        <div class="aspect-video overflow-hidden bg-slate-900">
-          <img
-            src="./kitchen-before-after1.jpeg"
-            alt="Kitchen remodel before and after transformation with white shaker cabinets and quartz waterfall island"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            loading="lazy"
-          />
-        </div>
-        <div class="p-6">
-          <span class="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-300 mb-3">
-            Kitchen Remodeling
-          </span>
-          <h3 class="text-lg font-semibold text-white">
-            Classic Oak to Modern Quartz Island
-          </h3>
-          <p class="mt-2 text-sm text-slate-400">
-            Exact room layout preserved — upgraded with white shaker cabinetry, brass fixtures, and AI-enhanced lighting.
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-7 hover:border-amber-400/40 transition">
+          <span class="text-xs font-bold tracking-widest text-amber-400">01</span>
+          <h3 data-i18n="srv_1_title" class="mt-3 text-xl font-bold text-white">Conversion-Focused Websites</h3>
+          <p data-i18n="srv_1_desc" class="mt-3 text-sm text-slate-400 leading-relaxed">
+            Clean, fast-loading, mobile-ready landing pages engineered to turn local Google &amp; social traffic into phone calls and quote requests.
           </p>
         </div>
-      </div>
 
-      <!-- Card 2: Bathroom Renovation -->
-      <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-400/50 transition">
-        <div class="aspect-video overflow-hidden bg-slate-900">
-          <img
-            src="./bathroom-before-after.jpeg"
-            alt="Bathroom renovation before and after transformation into a modern spa walk-in shower"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            loading="lazy"
-          />
-        </div>
-        <div class="p-6">
-          <span class="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-300 mb-3">
-            Bathroom Renovation
-          </span>
-          <h3 class="text-lg font-semibold text-white">
-            Dated Alcove Tub to Spa Walk-In Shower
-          </h3>
-          <p class="mt-2 text-sm text-slate-400">
-            Frameless glass enclosure, floating oak vanity, and marble porcelain tile visualization for local contractors.
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-7 hover:border-amber-400/40 transition">
+          <span class="text-xs font-bold tracking-widest text-amber-400">02</span>
+          <h3 data-i18n="srv_2_title" class="mt-3 text-xl font-bold text-white">Studio-Grade Brand Visuals</h3>
+          <p data-i18n="srv_2_desc" class="mt-3 text-sm text-slate-400 leading-relaxed">
+            We transform existing product or project photos into clean, editorial-quality campaign imagery without expensive studio shoots.
           </p>
         </div>
-      </div>
 
-      <!-- Card 3: Kitchen Remodel 2 -->
-      <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-400/50 transition">
-        <div class="aspect-video overflow-hidden bg-slate-900">
-          <img
-            src="./kitchen-before-after2.jpeg"
-            alt="Kitchen renovation before and after transformation with navy blue island and marble backsplash"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-            loading="lazy"
-          />
-        </div>
-        <div class="p-6">
-          <span class="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-300 mb-3">
-            Bespoke Kitchens
-          </span>
-          <h3 class="text-lg font-semibold text-white">
-            Traditional Wood to Designer Navy Island
-          </h3>
-          <p class="mt-2 text-sm text-slate-400">
-            Same plumbing &amp; window footprint transformed into a bright, open-concept showroom piece.
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-7 hover:border-amber-400/40 transition">
+          <span class="text-xs font-bold tracking-widest text-amber-400">03</span>
+          <h3 data-i18n="srv_3_title" class="mt-3 text-xl font-bold text-white">Short-Form Video Ads</h3>
+          <p data-i18n="srv_3_desc" class="mt-3 text-sm text-slate-400 leading-relaxed">
+            Scroll-stopping vertical video commercials tailored for Instagram Reels, TikTok, and Meta Ads to keep your pipeline full.
           </p>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-  
-  <!-- Nasıl Çalışır -->
-  <section id="process" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="text-center max-w-2xl mx-auto mb-14">
-      <h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-4">See the Work Before You Commit</h2>
-      <p class="text-slate-400">A straightforward three-step workflow designed for busy business owners.</p>
-    </div>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="relative pl-6 border-l border-slate-800">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Step 1</span>
-        <h3 class="text-lg font-display font-bold text-white mt-1 mb-2">Free Custom Concept</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">We review your current site and create a live homepage preview or sample visuals tailored specifically to your business.</p>
-      </div>
-      <div class="relative pl-6 border-l border-slate-800">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Step 2</span>
-        <h3 class="text-lg font-display font-bold text-white mt-1 mb-2">Refine & Finalize</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">If you love the direction, we customize every detail—your copy, phone numbers, booking links, and brand colors.</p>
-      </div>
-      <div class="relative pl-6 border-l border-slate-800">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Step 3</span>
-        <h3 class="text-lg font-display font-bold text-white mt-1 mb-2">Launch in 48 Hours</h3>
-        <p class="text-sm text-slate-400 leading-relaxed">We connect everything to your domain and deliver ready-to-post visuals and videos so you can start capturing leads immediately.</p>
       </div>
     </div>
   </section>
 
-  <!-- Paketler -->
-  <section id="packages" class="py-20 bg-slate-900/50 border-y border-slate-800/60">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-3">Transparent Packages</h2>
-        <p class="text-slate-400">Clear scope, fast delivery, and zero hidden fees.</p>
+  <!-- Portfolio / Before & After Showcase Section -->
+  <section id="portfolio" class="py-20 border-t border-slate-900 bg-slate-950 text-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span data-i18n="port_badge" class="text-xs font-semibold tracking-widest uppercase text-amber-400">
+          AI Visuals &amp; Remodel Showcase
+        </span>
+        <h2 data-i18n="port_title" class="mt-3 text-3xl md:text-4xl font-bold tracking-tight">
+          See the Transformation Before You Build
+        </h2>
+        <p data-i18n="port_subtitle" class="mt-4 text-slate-400 text-base md:text-lg">
+          We turn outdated project photos into high-converting before &amp; after showcases that win high-ticket kitchen and bathroom leads.
+        </p>
       </div>
-      <div class="grid md:grid-cols-2 gap-8">
-        <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col justify-between">
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-400/50 transition">
+          <div class="aspect-video overflow-hidden bg-slate-900">
+            <img
+              src="./kitchen-before-after-1.jpg"
+              alt="Kitchen remodel before and after transformation with white shaker cabinets and quartz waterfall island"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-6">
+            <span data-i18n="port_1_tag" class="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-300 mb-3">
+              Kitchen Remodeling
+            </span>
+            <h3 data-i18n="port_1_title" class="text-lg font-semibold text-white">
+              Classic Oak to Modern Quartz Island
+            </h3>
+            <p data-i18n="port_1_desc" class="mt-2 text-sm text-slate-400">
+              Exact room layout preserved — upgraded with white shaker cabinetry, brass fixtures, and AI-enhanced lighting.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-400/50 transition">
+          <div class="aspect-video overflow-hidden bg-slate-900">
+            <img
+              src="./bathroom-before-after.jpg"
+              alt="Bathroom renovation before and after transformation into a modern spa walk-in shower"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-6">
+            <span data-i18n="port_2_tag" class="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-300 mb-3">
+              Bathroom Renovation
+            </span>
+            <h3 data-i18n="port_2_title" class="text-lg font-semibold text-white">
+              Dated Alcove Tub to Spa Walk-In Shower
+            </h3>
+            <p data-i18n="port_2_desc" class="mt-2 text-sm text-slate-400">
+              Frameless glass enclosure, floating oak vanity, and marble porcelain tile visualization for local contractors.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="group bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-400/50 transition">
+          <div class="aspect-video overflow-hidden bg-slate-900">
+            <img
+              src="./kitchen-before-after-2.jpg"
+              alt="Kitchen renovation before and after transformation with navy blue island and marble backsplash"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-6">
+            <span data-i18n="port_3_tag" class="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-amber-400/10 text-amber-300 mb-3">
+              Bespoke Kitchens
+            </span>
+            <h3 data-i18n="port_3_title" class="text-lg font-semibold text-white">
+              Traditional Wood to Designer Navy Island
+            </h3>
+            <p data-i18n="port_3_desc" class="mt-2 text-sm text-slate-400">
+              Same plumbing &amp; window footprint transformed into a bright, open-concept showroom piece.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="py-20 border-t border-slate-900 bg-slate-900/30">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 data-i18n="how_title" class="text-3xl md:text-4xl font-bold tracking-tight text-white">
+          See the Work Before You Commit
+        </h2>
+        <p data-i18n="how_subtitle" class="mt-4 text-slate-400 text-base md:text-lg">
+          A straightforward three-step workflow designed for busy business owners.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-800 bg-slate-950/70 p-7">
+          <span data-i18n="step_1_lbl" class="inline-block text-xs font-bold uppercase tracking-wider text-amber-400">Step 1</span>
+          <h3 data-i18n="step_1_title" class="mt-2 text-xl font-bold text-white">Free Custom Concept</h3>
+          <p data-i18n="step_1_desc" class="mt-3 text-sm text-slate-400 leading-relaxed">
+            We review your current site and create a live homepage preview or sample visuals tailored specifically to your business.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-950/70 p-7">
+          <span data-i18n="step_2_lbl" class="inline-block text-xs font-bold uppercase tracking-wider text-amber-400">Step 2</span>
+          <h3 data-i18n="step_2_title" class="mt-2 text-xl font-bold text-white">Refine &amp; Finalize</h3>
+          <p data-i18n="step_2_desc" class="mt-3 text-sm text-slate-400 leading-relaxed">
+            If you love the direction, we customize every detail—your copy, phone numbers, booking links, and brand colors.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-950/70 p-7">
+          <span data-i18n="step_3_lbl" class="inline-block text-xs font-bold uppercase tracking-wider text-amber-400">Step 3</span>
+          <h3 data-i18n="step_3_title" class="mt-2 text-xl font-bold text-white">Launch in 48 Hours</h3>
+          <p data-i18n="step_3_desc" class="mt-3 text-sm text-slate-400 leading-relaxed">
+            We connect everything to your domain and deliver ready-to-post visuals and videos so you can start capturing leads immediately.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section id="packages" class="py-20 border-t border-slate-900 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 data-i18n="pkg_title" class="text-3xl md:text-4xl font-bold tracking-tight text-white">
+          Transparent Packages
+        </h2>
+        <p data-i18n="pkg_subtitle" class="mt-4 text-slate-400 text-base md:text-lg">
+          Clear scope, fast delivery, and zero hidden fees.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+        <!-- Package 1: Storefront Refresh -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-7 flex flex-col justify-between">
           <div>
-            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">One-Time Launch</span>
-            <h3 class="text-2xl font-display font-bold text-white mt-1 mb-2">Storefront Refresh</h3>
-            <p class="text-sm text-slate-400 mb-6">Ideal for local service businesses needing a fast, high-converting online presence.</p>
-            <div class="text-3xl font-display font-extrabold text-white mb-6">$395 <span class="text-sm font-normal text-slate-400">/ £315 one-time</span></div>
-            <ul class="space-y-3 text-sm text-slate-300 mb-8">
-              <li>✓ Custom mobile-first single-page website</li>
-              <li>✓ 5 studio-grade AI brand & service visuals</li>
-              <li>✓ Lead capture / quote request form setup</li>
-              <li>✓ Connected to your custom domain in 48h</li>
+            <span data-i18n="pkg_1_badge" class="inline-block text-xs font-semibold uppercase tracking-wider text-slate-400">One-Time Launch</span>
+            <h3 data-i18n="pkg_1_title" class="mt-2 text-2xl font-bold text-white">Storefront Refresh</h3>
+            <p data-i18n="pkg_1_desc" class="mt-2 text-sm text-slate-400">
+              Ideal for local service businesses needing a fast, high-converting online presence.
+            </p>
+            <div data-i18n="pkg_1_price" class="mt-6 text-3xl font-extrabold text-white">
+              $395 / £315 <span class="text-sm font-medium text-slate-400">one-time</span>
+            </div>
+            <p id="rate-note-1" class="hidden mt-1.5 text-xs text-slate-400"></p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_1_f1">Custom mobile-first single-page website</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_1_f2">5 studio-grade AI brand &amp; service visuals</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_1_f3">Lead capture / quote request form setup</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_1_f4">Connected to your custom domain in 48h</span></li>
             </ul>
           </div>
-          <a href="#contact" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-semibold py-3 rounded-xl transition">Start With Refresh</a>
+          <a
+            href="#contact"
+            onclick="selectPackage('concept')"
+            data-i18n="pkg_1_btn"
+            class="mt-8 block w-full text-center rounded-xl border border-slate-700 bg-slate-800 py-3 text-sm font-semibold text-white hover:border-amber-400 hover:text-amber-300 transition"
+          >
+            Start With Refresh
+          </a>
         </div>
 
-        <div class="bg-slate-900 p-8 rounded-2xl border-2 border-sky-500 flex flex-col justify-between relative">
-          <span class="absolute -top-3 right-6 bg-sky-500 text-slate-950 text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+        <!-- Package 2: Monthly Growth -->
+        <div class="relative rounded-2xl border border-slate-700 bg-slate-900/80 p-7 flex flex-col justify-between">
+          <span data-i18n="pkg_2_pop" class="absolute -top-3.5 right-6 rounded-full bg-slate-800 border border-slate-600 px-3 py-1 text-xs font-bold text-slate-200">
+            Most Popular
+          </span>
           <div>
-            <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Monthly Growth</span>
-            <h3 class="text-2xl font-display font-bold text-white mt-1 mb-2">Creative Content Partner</h3>
-            <p class="text-sm text-slate-400 mb-6">Ongoing visual assets and video ads to keep your social feeds and ad campaigns converting.</p>
-            <div class="text-3xl font-display font-extrabold text-white mb-6">$500 <span class="text-sm font-normal text-slate-400">/ £395 per month</span></div>
-            <ul class="space-y-3 text-sm text-slate-300 mb-8">
-              <li>✓ 12 custom brand & product visuals monthly</li>
-              <li>✓ 4 short-form vertical video ads (Reels / TikTok)</li>
-              <li>✓ Ad copy & hook variations included</li>
-              <li>✓ Priority 48-hour revisions & support</li>
+            <span data-i18n="pkg_2_badge" class="inline-block text-xs font-semibold uppercase tracking-wider text-amber-400">Monthly Growth</span>
+            <h3 data-i18n="pkg_2_title" class="mt-2 text-2xl font-bold text-white">Creative Content Partner</h3>
+            <p data-i18n="pkg_2_desc" class="mt-2 text-sm text-slate-400">
+              Ongoing visual assets and video ads to keep your social feeds and ad campaigns converting.
+            </p>
+            <div data-i18n="pkg_2_price" class="mt-6 text-3xl font-extrabold text-white">
+              $500 / £395 <span class="text-sm font-medium text-slate-400">per month</span>
+            </div>
+            <p id="rate-note-2" class="hidden mt-1.5 text-xs text-slate-400"></p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_2_f1">12 custom brand &amp; product visuals monthly</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_2_f2">4 short-form vertical video ads (Reels / TikTok)</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_2_f3">Ad copy &amp; hook variations included</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_2_f4">Priority 48-hour revisions &amp; support</span></li>
             </ul>
           </div>
-          <a href="#contact" class="block text-center bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold py-3 rounded-xl transition">Book Monthly Partner</a>
+          <a
+            href="#contact"
+            onclick="selectPackage('monthly')"
+            data-i18n="pkg_2_btn"
+            class="mt-8 block w-full text-center rounded-xl border border-amber-400/60 bg-amber-400/10 py-3 text-sm font-bold text-amber-300 hover:bg-amber-400 hover:text-slate-950 transition"
+          >
+            Book Monthly Partner
+          </a>
+        </div>
+
+        <!-- Package 3: Website + Monthly Visuals Bundle -->
+        <div class="relative rounded-2xl border-2 border-amber-400 bg-slate-900/95 p-7 flex flex-col justify-between shadow-xl shadow-amber-500/15">
+          <span data-i18n="pkg_3_pop" class="absolute -top-3.5 right-6 rounded-full bg-amber-400 px-3 py-1 text-xs font-bold text-slate-950">
+            Best Value · Save $145
+          </span>
+          <div>
+            <span data-i18n="pkg_3_badge" class="inline-block text-xs font-semibold uppercase tracking-wider text-amber-400">Complete Bundle</span>
+            <h3 data-i18n="pkg_3_title" class="mt-2 text-2xl font-bold text-white">Website + Monthly Visuals</h3>
+            <p data-i18n="pkg_3_desc" class="mt-2 text-sm text-slate-400">
+              Full storefront launch plus ongoing monthly AI visuals &amp; video ads at a bundled discount.
+            </p>
+            <div data-i18n="pkg_3_price" class="mt-6 text-3xl font-extrabold text-white">
+              $750 / £595 <span class="block mt-1 text-sm font-medium text-amber-300">1st month, then $500 / £395/mo</span>
+            </div>
+            <p id="rate-note-3" class="hidden mt-1.5 text-xs text-slate-400"></p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_3_f1">Everything in Storefront Refresh ($395 value)</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_3_f2">12 custom AI visuals + 4 vertical video ads/mo</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_3_f3">Monthly website gallery &amp; offer updates included</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span data-i18n="pkg_3_f4">Priority 48-hour launch &amp; ongoing support</span></li>
+            </ul>
+          </div>
+          <a
+            href="#contact"
+            onclick="selectPackage('both')"
+            data-i18n="pkg_3_btn"
+            class="mt-8 block w-full text-center rounded-xl bg-amber-400 py-3 text-sm font-bold text-slate-950 hover:bg-amber-300 transition"
+          >
+            Get Complete Bundle
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- İletişim Formu -->
-  <section id="contact" class="py-20 max-w-3xl mx-auto px-4 sm:px-6 text-center">
-    <h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-4">Want to See a Free Concept for Your Brand?</h2>
-    <p class="text-slate-400 mb-8">Send us your current website or Instagram handle and we will reply within 24 hours.</p>
-    <form id="contact-form" class="bg-slate-900 border border-slate-800 p-6 sm:p-8 rounded-2xl text-left grid sm:grid-cols-2 gap-4">
-      <div>
-        <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400 mb-1.5">Your Name</label>
-        <input id="c-name" type="text" required placeholder="Alex Morgan" class="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white focus:outline-none focus:border-sky-500" />
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 border-t border-slate-900 bg-slate-900/40">
+    <div class="max-w-xl mx-auto px-6">
+      <div class="text-center mb-10">
+        <h2 data-i18n="contact_title" class="text-3xl font-bold tracking-tight text-white">
+          Want to See a Free Concept for Your Brand?
+        </h2>
+        <p data-i18n="contact_subtitle" class="mt-3 text-slate-400 text-sm sm:text-base">
+          Send us your current website or Instagram handle and we will reply within 24 hours.
+        </p>
       </div>
-      <div>
-        <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400 mb-1.5">Business Website / Instagram</label>
-        <input id="c-biz" type="text" required placeholder="yourbusiness.com" class="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white focus:outline-none focus:border-sky-500" />
-      </div>
-      <div class="sm:col-span-2">
-        <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400 mb-1.5">What are you looking for?</label>
-        <select id="c-service" class="w-full px-4 py-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white focus:outline-none focus:border-sky-500">
-          <option>Free Website Concept ($395 Refresh)</option>
-          <option>Monthly AI Visuals & Video Ads ($500/mo)</option>
-          <option>Both Website + Monthly Visuals</option>
-        </select>
-      </div>
-      <div class="sm:col-span-2 mt-2">
-        <button type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold py-3.5 rounded-xl transition">
+
+      <form onsubmit="handleFormSubmit(event)" class="rounded-2xl border border-slate-800 bg-slate-950 p-6 sm:p-8 space-y-5">
+        <div>
+          <label for="name" data-i18n="form_name_lbl" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">
+            Your Name
+          </label>
+          <input
+            id="name"
+            type="text"
+            required
+            placeholder="John Smith"
+            class="w-full rounded-xl border border-slate-800 bg-slate-900 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="website" data-i18n="form_web_lbl" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">
+            Business Website / Instagram
+          </label>
+          <input
+            id="website"
+            type="text"
+            required
+            placeholder="https://yourbusiness.com or @yourhandle"
+            class="w-full rounded-xl border border-slate-800 bg-slate-900 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="service" data-i18n="form_srv_lbl" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">
+            What are you looking for?
+          </label>
+          <select
+            id="service"
+            class="w-full rounded-xl border border-slate-800 bg-slate-900 px-4 py-3 text-sm text-white focus:border-amber-400 focus:outline-none"
+          >
+            <option value="concept" data-i18n="opt_1">Free Website Concept ($395 Refresh)</option>
+            <option value="monthly" data-i18n="opt_2">Monthly AI Visuals &amp; Video Ads ($500/mo)</option>
+            <option value="both" data-i18n="opt_3">Website + Monthly Visuals ($750 1st mo, then $500/mo)</option>
+          </select>
+        </div>
+
+        <button
+          type="submit"
+          data-i18n="form_submit"
+          class="w-full rounded-xl bg-amber-400 py-3.5 text-sm font-bold text-slate-950 hover:bg-amber-300 transition"
+        >
           Send Concept Request
         </button>
-      </div>
-    </form>
-    <p class="text-xs text-slate-500 mt-5">
-      Or email directly: <a href="mailto:kemal@verocraftdigital.com" class="text-sky-400 hover:underline">kemal@verocraftdigital.com</a>
-    </p>
+
+        <p class="text-center text-xs text-slate-400 pt-1">
+          <span data-i18n="form_or_email">Or email directly:</span>
+          <a href="mailto:kemal@verocraftdigital.com" class="text-amber-400 hover:underline font-medium">kemal@verocraftdigital.com</a>
+        </p>
+      </form>
+    </div>
   </section>
 
-  <!-- Alt Bilgi -->
-  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500 px-4">
-    <p>© 2026 VeroCraft Digital · Digital Storefronts & Visual Campaigns · <a href="mailto:hello@verocraftdigital.com" class="hover:text-slate-300">hello@verocraftdigital.com</a></p>
+  <!-- Footer -->
+  <footer class="border-t border-slate-900 py-8 text-center text-xs text-slate-500 px-6">
+    <p data-i18n="footer_text">
+      © 2026 VeroCraft Digital · Digital Storefronts &amp; Visual Campaigns · hello@verocraftdigital.com
+    </p>
   </footer>
 
+  <!-- Bilingual Dictionary, Live FX Conversion & Switcher Script -->
   <script>
-    document.getElementById('contact-form').addEventListener('submit', function(e) {
+    // Base USD package prices
+    const BASE_USD_REFRESH = 395;
+    const BASE_USD_MONTHLY = 500;
+    const BASE_USD_BUNDLE = 750; // Saves $145 on Storefront Refresh when bundled
+    // Optional free-market selling spread multiplier (1.00 = spot rate; e.g. 1.01 = +1% selling spread)
+    const SELL_SPREAD = 1.0;
+    const FALLBACK_USD_TRY = 51.26;
+    const FX_CACHE_KEY = "verocraft_usd_try_cache";
+    const FX_CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
+
+    let currentLang = "en";
+    let liveUsdTryRate = FALLBACK_USD_TRY;
+
+    function formatTRY(amount) {
+      return new Intl.NumberFormat("tr-TR", {
+        maximumFractionDigits: 0
+      }).format(Math.round(amount));
+    }
+
+    function formatRate(rate) {
+      return new Intl.NumberFormat("tr-TR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      }).format(rate);
+    }
+
+    function getTurkishPricingStrings() {
+      const effectiveRate = liveUsdTryRate * SELL_SPREAD;
+      const refreshTry = formatTRY(BASE_USD_REFRESH * effectiveRate);
+      const monthlyTry = formatTRY(BASE_USD_MONTHLY * effectiveRate);
+      const bundleTry = formatTRY(BASE_USD_BUNDLE * effectiveRate);
+      const savingsTry = formatTRY((BASE_USD_REFRESH + BASE_USD_MONTHLY - BASE_USD_BUNDLE) * effectiveRate);
+      const rateStr = formatRate(effectiveRate);
+      return {
+        pkg_1_price: `${refreshTry} TL <span class="text-sm font-medium text-slate-400">tek seferlik</span>`,
+        pkg_2_price: `${monthlyTry} TL <span class="text-sm font-medium text-slate-400">/ ay</span>`,
+        pkg_3_pop: `En Avantajlı · ${savingsTry} TL Tasarruf`,
+        pkg_3_price: `${bundleTry} TL <span class="block mt-1 text-sm font-medium text-amber-300">ilk ay, sonra ${monthlyTry} TL / ay</span>`,
+        opt_1: `Ücretsiz Web Sitesi Konsepti (${refreshTry} TL Yenileme)`,
+        opt_2: `Aylık AI Görsel & Video Reklamlar (${monthlyTry} TL/ay)`,
+        opt_3: `Web Sitesi + Aylık Görsel Paketi (İlk ay ${bundleTry} TL, sonra ${monthlyTry} TL/ay)`,
+        rate_note_1: `Baz: $${BASE_USD_REFRESH} · Anlık serbest piyasa kuru: 1 USD = ${rateStr} TL`,
+        rate_note_2: `Baz: $${BASE_USD_MONTHLY}/ay · Anlık serbest piyasa kuru: 1 USD = ${rateStr} TL`,
+        rate_note_3: `Baz: $${BASE_USD_BUNDLE} ilk ay, sonra $${BASE_USD_MONTHLY}/ay · Kur: 1 USD = ${rateStr} TL`
+      };
+    }
+
+    const translations = {
+      en: {
+        nav_services: "Services",
+        nav_portfolio: "Showcase",
+        nav_how: "How It Works",
+        nav_packages: "Packages",
+        nav_cta: "Request Free Concept",
+        hero_badge: "Serving Local & Boutique Businesses Across the US & UK",
+        hero_title: "Modern Websites & Studio-Grade Visuals Built to Book More Clients.",
+        hero_subtitle: "Outdated websites and weak product photos quietly cost you leads every day. We design high-converting storefronts and scroll-stopping video ads—delivered in days, not months.",
+        hero_cta_primary: "Get a Free Homepage Concept",
+        hero_cta_secondary: "View Packages",
+        stat_1_val: "48-Hour",
+        stat_1_lbl: "Concept Turnaround",
+        stat_2_val: "Zero",
+        stat_2_lbl: "Camera Crew Costs",
+        stat_3_val: "100%",
+        stat_3_lbl: "Mobile-First Design",
+        services_title: "Everything Your Digital Storefront Needs",
+        services_subtitle: "No bloated agency retainers. Just fast, measurable upgrades to how customers see your brand online.",
+        srv_1_title: "Conversion-Focused Websites",
+        srv_1_desc: "Clean, fast-loading, mobile-ready landing pages engineered to turn local Google & social traffic into phone calls and quote requests.",
+        srv_2_title: "Studio-Grade Brand Visuals",
+        srv_2_desc: "We transform existing product or project photos into clean, editorial-quality campaign imagery without expensive studio shoots.",
+        srv_3_title: "Short-Form Video Ads",
+        srv_3_desc: "Scroll-stopping vertical video commercials tailored for Instagram Reels, TikTok, and Meta Ads to keep your pipeline full.",
+        port_badge: "AI Visuals & Remodel Showcase",
+        port_title: "See the Transformation Before You Build",
+        port_subtitle: "We turn outdated project photos into high-converting before & after showcases that win high-ticket kitchen and bathroom leads.",
+        port_1_tag: "Kitchen Remodeling",
+        port_1_title: "Classic Oak to Modern Quartz Island",
+        port_1_desc: "Exact room layout preserved — upgraded with white shaker cabinetry, brass fixtures, and AI-enhanced lighting.",
+        port_2_tag: "Bathroom Renovation",
+        port_2_title: "Dated Alcove Tub to Spa Walk-In Shower",
+        port_2_desc: "Frameless glass enclosure, floating oak vanity, and marble porcelain tile visualization for local contractors.",
+        port_3_tag: "Bespoke Kitchens",
+        port_3_title: "Traditional Wood to Designer Navy Island",
+        port_3_desc: "Same plumbing & window footprint transformed into a bright, open-concept showroom piece.",
+        how_title: "See the Work Before You Commit",
+        how_subtitle: "A straightforward three-step workflow designed for busy business owners.",
+        step_1_lbl: "Step 1",
+        step_1_title: "Free Custom Concept",
+        step_1_desc: "We review your current site and create a live homepage preview or sample visuals tailored specifically to your business.",
+        step_2_lbl: "Step 2",
+        step_2_title: "Refine & Finalize",
+        step_2_desc: "If you love the direction, we customize every detail—your copy, phone numbers, booking links, and brand colors.",
+        step_3_lbl: "Step 3",
+        step_3_title: "Launch in 48 Hours",
+        step_3_desc: "We connect everything to your domain and deliver ready-to-post visuals and videos so you can start capturing leads immediately.",
+        pkg_title: "Transparent Packages",
+        pkg_subtitle: "Clear scope, fast delivery, and zero hidden fees.",
+        pkg_1_badge: "One-Time Launch",
+        pkg_1_title: "Storefront Refresh",
+        pkg_1_desc: "Ideal for local service businesses needing a fast, high-converting online presence.",
+        pkg_1_price: '$395 / £315 <span class="text-sm font-medium text-slate-400">one-time</span>',
+        pkg_1_f1: "Custom mobile-first single-page website",
+        pkg_1_f2: "5 studio-grade AI brand & service visuals",
+        pkg_1_f3: "Lead capture / quote request form setup",
+        pkg_1_f4: "Connected to your custom domain in 48h",
+        pkg_1_btn: "Start With Refresh",
+        pkg_2_pop: "Most Popular",
+        pkg_2_badge: "Monthly Growth",
+        pkg_2_title: "Creative Content Partner",
+        pkg_2_desc: "Ongoing visual assets and video ads to keep your social feeds and ad campaigns converting.",
+        pkg_2_price: '$500 / £395 <span class="text-sm font-medium text-slate-400">per month</span>',
+        pkg_2_f1: "12 custom brand & product visuals monthly",
+        pkg_2_f2: "4 short-form vertical video ads (Reels / TikTok)",
+        pkg_2_f3: "Ad copy & hook variations included",
+        pkg_2_f4: "Priority 48-hour revisions & support",
+        pkg_2_btn: "Book Monthly Partner",
+        pkg_3_pop: "Best Value · Save $145",
+        pkg_3_badge: "Complete Bundle",
+        pkg_3_title: "Website + Monthly Visuals",
+        pkg_3_desc: "Full storefront launch plus ongoing monthly AI visuals & video ads at a bundled discount.",
+        pkg_3_price: '$750 / £595 <span class="block mt-1 text-sm font-medium text-amber-300">1st month, then $500 / £395/mo</span>',
+        pkg_3_f1: "Everything in Storefront Refresh ($395 value)",
+        pkg_3_f2: "12 custom AI visuals + 4 vertical video ads/mo",
+        pkg_3_f3: "Monthly website gallery & offer updates included",
+        pkg_3_f4: "Priority 48-hour launch & ongoing support",
+        pkg_3_btn: "Get Complete Bundle",
+        contact_title: "Want to See a Free Concept for Your Brand?",
+        contact_subtitle: "Send us your current website or Instagram handle and we will reply within 24 hours.",
+        form_name_lbl: "Your Name",
+        form_web_lbl: "Business Website / Instagram",
+        form_srv_lbl: "What are you looking for?",
+        opt_1: "Free Website Concept ($395 Refresh)",
+        opt_2: "Monthly AI Visuals & Video Ads ($500/mo)",
+        opt_3: "Website + Monthly Visuals ($750 1st mo, then $500/mo)",
+        form_submit: "Send Concept Request",
+        form_or_email: "Or email directly:",
+        footer_text: "© 2026 VeroCraft Digital · Digital Storefronts & Visual Campaigns · hello@verocraftdigital.com"
+      },
+      tr: {
+        nav_services: "Hizmetler",
+        nav_portfolio: "Örnek İşler",
+        nav_how: "Nasıl Çalışır?",
+        nav_packages: "Paketler",
+        nav_cta: "Ücretsiz Konsept İste",
+        hero_badge: "ABD ve İngiltere'deki Yerel ve Butik İşletmelere Özel",
+        hero_title: "Daha Fazla Müşteri Kazandıran Modern Web Siteleri ve Stüdyo Kalitesinde Görseller.",
+        hero_subtitle: "Eski web siteleri ve zayıf proje fotoğrafları her gün potansiyel müşterilerinizi kaybettirir. Aylar sürmeden, günler içinde teslim edilen yüksek dönüşümlü vitrinler ve dikkat çekici video reklamlar tasarlıyoruz.",
+        hero_cta_primary: "Ücretsiz Ana Sayfa Konsepti Al",
+        hero_cta_secondary: "Paketleri İncele",
+        stat_1_val: "48 Saat",
+        stat_1_lbl: "Konsept Teslim Süresi",
+        stat_2_val: "Sıfır",
+        stat_2_lbl: "Kamera Ekibi Maliyeti",
+        stat_3_val: "%100",
+        stat_3_lbl: "Mobil Uyumlu Tasarım",
+        services_title: "Dijital Vitrininizin İhtiyacı Olan Her Şey",
+        services_subtitle: "Şişirilmiş ajans sözleşmeleri yok. Müşterilerin markanızı internette görme biçimini hızla ve ölçülebilir şekilde yeniliyoruz.",
+        srv_1_title: "Dönüşüm Odaklı Web Siteleri",
+        srv_1_desc: "Google ve sosyal medya trafiğini doğrudan telefon aramalarına ve teklif taleplerine dönüştüren, hızlı yüklenen mobil uyumlu sayfalar.",
+        srv_2_title: "Stüdyo Kalitesinde Marka Görselleri",
+        srv_2_desc: "Mevcut ürün veya proje fotoğraflarınızı pahalı stüdyo çekimlerine gerek kalmadan temiz, profesyonel kampanya görsellerine dönüştürüyoruz.",
+        srv_3_title: "Kısa Video Reklamlar",
+        srv_3_desc: "Müşteri akışınızı sürekli canlı tutmak için Instagram Reels, TikTok ve Meta Reklamları'na özel dikkat çekici dikey video reklamları.",
+        port_badge: "Yapay Zeka Görselleri & Tadilat Vitrini",
+        port_title: "İnşa Etmeden Önce Dönüşümü Görün",
+        port_subtitle: "Eski proje fotoğraflarını, yüksek bütçeli mutfak ve banyo müşterileri kazandıran etkileyici öncesi/sonrası vitrinlere dönüştürüyoruz.",
+        port_1_tag: "Mutfak Tadilatı",
+        port_1_title: "Klasik Meşeden Modern Kuvars Adaya",
+        port_1_desc: "Mevcut oda yerleşimi birebir korunarak beyaz shaker dolaplar, pirinç armatürler ve AI destekli aydınlatma ile yenilendi.",
+        port_2_tag: "Banyo Yenileme",
+        port_2_title: "Eski Küvetten Modern Spa Duşakabine",
+        port_2_desc: "Yerel tadilat firmaları için çerçevesiz cam duşakabin, yüzer meşe lavabo dolabı ve mermer görünümlü porselen fayans görselleştirmesi.",
+        port_3_tag: "Özel Tasarım Mutfaklar",
+        port_3_title: "Geleneksel Ahşaptan Lacivert Tasarım Adaya",
+        port_3_desc: "Aynı tesisat ve pencere yerleşimi korunarak aydınlık, ferah ve modern bir showroom mutfağına dönüştürüldü.",
+        how_title: "Karar Vermeden Önce Çalışmayı Görün",
+        how_subtitle: "Yoğun işletme sahipleri için tasarlanmış net ve zahmetsiz 3 adımlı süreç.",
+        step_1_lbl: "1. Adım",
+        step_1_title: "Ücretsiz Özel Konsept",
+        step_1_desc: "Mevcut sitenizi inceliyor ve doğrudan işletmenize özel canlı bir ana sayfa önizlemesi veya örnek görseller hazırlıyoruz.",
+        step_2_lbl: "2. Adım",
+        step_2_title: "İncele ve Özelleştir",
+        step_2_desc: "Yönümüzü beğendiğinizde metinleri, telefon numaralarını, randevu bağlantılarını ve marka renklerinizi eksiksiz uyarlıyoruz.",
+        step_3_lbl: "3. Adım",
+        step_3_title: "48 Saatte Yayına Al",
+        step_3_desc: "Her şeyi alan adınıza bağlıyor, paylaşıma hazır görsel ve videoları teslim ediyoruz; hemen müşteri toplamaya başlayabilirsiniz.",
+        pkg_title: "Şeffaf Paketler",
+        pkg_subtitle: "Net kapsam, hızlı teslimat ve gizli ücret yok.",
+        pkg_1_badge: "Tek Seferlik Kurulum",
+        pkg_1_title: "Dijital Vitrin Yenileme",
+        pkg_1_desc: "Hızlı ve yüksek dönüşümlü bir web varlığına ihtiyaç duyan yerel hizmet işletmeleri için ideal.",
+        pkg_1_price: "",
+        pkg_1_f1: "Özel, mobil öncelikli tek sayfa web sitesi",
+        pkg_1_f2: "5 adet stüdyo kalitesinde AI marka ve hizmet görseli",
+        pkg_1_f3: "Müşteri adayı / teklif talep formu kurulumu",
+        pkg_1_f4: "48 saatte kendi alan adınıza bağlantı",
+        pkg_1_btn: "Yenileme Paketiyle Başla",
+        pkg_2_pop: "En Popüler",
+        pkg_2_badge: "Aylık Büyüme",
+        pkg_2_title: "Kreatif İçerik Ortağı",
+        pkg_2_desc: "Sosyal medya akışınızı ve reklam kampanyalarınızı sürekli dönüştüren düzenli görsel ve video içerikleri.",
+        pkg_2_price: "",
+        pkg_2_f1: "Aylık 12 adet özel marka ve proje görseli",
+        pkg_2_f2: "4 adet kısa dikey video reklam (Reels / TikTok)",
+        pkg_2_f3: "Reklam metni ve dikkat çekici kanca (hook) varyasyonları",
+        pkg_2_f4: "Öncelikli 48 saat içinde revizyon ve destek",
+        pkg_2_btn: "Aylık Ortağı Seç",
+        pkg_3_pop: "",
+        pkg_3_badge: "Tam Büyüme Paketi",
+        pkg_3_title: "Web Sitesi + Aylık Görsel",
+        pkg_3_desc: "Paket indirimiyle eksiksiz web sitesi kurulumu + her ay düzenli AI görseller ve video reklamlar.",
+        pkg_3_price: "",
+        pkg_3_f1: "Dijital Vitrin Yenileme paketindeki her şey ($395 değerinde)",
+        pkg_3_f2: "Aylık 12 özel AI görsel + 4 dikey video reklam",
+        pkg_3_f3: "Aylık web sitesi galeri ve kampanya güncellemeleri dahil",
+        pkg_3_f4: "Öncelikli 48 saatte yayına alma ve sürekli destek",
+        pkg_3_btn: "Tam Paketi Seç",
+        contact_title: "Markanız İçin Ücretsiz Bir Konsept Görmek İster misiniz?",
+        contact_subtitle: "Mevcut web sitenizi veya Instagram hesabınızı gönderin, 24 saat içinde size dönüş yapalım.",
+        form_name_lbl: "Adınız Soyadınız",
+        form_web_lbl: "İşletme Web Sitesi / Instagram",
+        form_srv_lbl: "Ne ile ilgileniyorsunuz?",
+        opt_1: "",
+        opt_2: "",
+        opt_3: "",
+        form_submit: "Konsept Talebi Gönder",
+        form_or_email: "Veya doğrudan e-posta gönderin:",
+        footer_text: "© 2026 VeroCraft Digital · Dijital Vitrinler & Görsel Kampanyalar · hello@verocraftdigital.com"
+      }
+    };
+
+    function applyTranslations() {
+      const dynamicTr = getTurkishPricingStrings();
+      const dict = currentLang === "tr" ? { ...translations.tr, ...dynamicTr } : translations.en;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) {
+          if (key === "pkg_1_price" || key === "pkg_2_price" || key === "pkg_3_price") {
+            el.innerHTML = dict[key];
+          } else {
+            el.textContent = dict[key];
+          }
+        }
+      });
+
+      const heroBadgeWrap = document.getElementById("hero-badge-wrap");
+      if (heroBadgeWrap) {
+        heroBadgeWrap.style.display = currentLang === "tr" ? "none" : "inline-flex";
+      }
+
+      const note1 = document.getElementById("rate-note-1");
+      const note2 = document.getElementById("rate-note-2");
+      const note3 = document.getElementById("rate-note-3");
+      if (currentLang === "tr") {
+        note1.textContent = dynamicTr.rate_note_1;
+        note2.textContent = dynamicTr.rate_note_2;
+        note3.textContent = dynamicTr.rate_note_3;
+        note1.classList.remove("hidden");
+        note2.classList.remove("hidden");
+        note3.classList.remove("hidden");
+      } else {
+        note1.classList.add("hidden");
+        note2.classList.add("hidden");
+        note3.classList.add("hidden");
+      }
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      const btnEn = document.getElementById("btn-en");
+      const btnTr = document.getElementById("btn-tr");
+
+      if (lang === "en") {
+        btnEn.className = "px-2.5 py-1 rounded-md transition bg-amber-400 text-slate-950";
+        btnTr.className = "px-2.5 py-1 rounded-md transition text-slate-400 hover:text-white";
+      } else {
+        btnTr.className = "px-2.5 py-1 rounded-md transition bg-amber-400 text-slate-950";
+        btnEn.className = "px-2.5 py-1 rounded-md transition text-slate-400 hover:text-white";
+      }
+
+      applyTranslations();
+    }
+
+    function selectPackage(value) {
+      const select = document.getElementById("service");
+      if (select) {
+        select.value = value;
+      }
+    }
+
+    async function fetchLiveUsdTryRate() {
+      try {
+        const cached = localStorage.getItem(FX_CACHE_KEY);
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed && parsed.rate && Date.now() - parsed.ts < FX_CACHE_TTL_MS) {
+            liveUsdTryRate = parsed.rate;
+            if (currentLang === "tr") applyTranslations();
+            return;
+          }
+        }
+      } catch (_) {}
+
+      const sources = [
+        async () => {
+          const res = await fetch("https://open.er-api.com/v6/latest/USD", { cache: "no-store" });
+          const data = await res.json();
+          return data?.rates?.TRY;
+        },
+        async () => {
+          const res = await fetch("https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json", { cache: "no-store" });
+          const data = await res.json();
+          return data?.usd?.try;
+        },
+        async () => {
+          const res = await fetch("https://api.frankfurter.app/latest?from=USD&to=TRY", { cache: "no-store" });
+          const data = await res.json();
+          return data?.rates?.TRY;
+        }
+      ];
+
+      for (const getRate of sources) {
+        try {
+          const rate = await getRate();
+          if (typeof rate === "number" && rate > 10) {
+            liveUsdTryRate = rate;
+            try {
+              localStorage.setItem(FX_CACHE_KEY, JSON.stringify({ rate, ts: Date.now() }));
+            } catch (_) {}
+            if (currentLang === "tr") applyTranslations();
+            return;
+          }
+        } catch (_) {}
+      }
+    }
+
+    function handleFormSubmit(e) {
       e.preventDefault();
-      const name = document.getElementById('c-name').value.trim();
-      const biz = document.getElementById('c-biz').value.trim();
-      const service = document.getElementById('c-service').value;
-      const subject = encodeURIComponent('Free Concept Request - ' + biz);
-      const body = encodeURIComponent('Hi Kemal,\n\nName: ' + name + '\nBusiness: ' + biz + '\nInterested in: ' + service + '\n\nLooking forward to seeing the concept!');
-      window.location.href = 'mailto:kemal@verocraftdigital.com?subject=' + subject + '&body=' + body;
-    });
+      const name = document.getElementById("name").value.trim();
+      const website = document.getElementById("website").value.trim();
+      const serviceSelect = document.getElementById("service");
+      const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+      const subject = encodeURIComponent(`VeroCraft Digital Concept Request - ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nWebsite/IG: ${website}\nInterested in: ${serviceText}`);
+      window.location.href = `mailto:kemal@verocraftdigital.com?subject=${subject}&body=${body}`;
+    }
+
+    // Default to English on initial load & keep USD/TRY rate updated in background
+    setLanguage("en");
+    fetchLiveUsdTryRate();
+    setInterval(fetchLiveUsdTryRate, FX_CACHE_TTL_MS);
   </script>
 </body>
 </html>
