@@ -1,1 +1,301 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diamond Studio × Mehmet Soyal Kuyumculuk | Kayseri</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background-color: #06120f; color: #f5f2eb; }
+    .font-serif-lux { font-family: 'Cormorant Garamond', Georgia, serif; }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-300 selection:text-emerald-950">
 
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-50 border-b border-emerald-900/60 bg-[#06120f]/90 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-amber-300/50 text-amber-300 text-sm font-serif-lux font-bold">
+          DS
+        </span>
+        <div>
+          <div class="font-serif-lux text-lg sm:text-xl font-semibold tracking-wide text-white leading-none">
+            DIAMOND STUDIO
+          </div>
+          <div class="text-[10px] tracking-[0.22em] uppercase text-amber-300/80 mt-1">
+            Mehmet Soyal Kuyumculuk · Kayseri
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.18em] text-stone-300">
+        <a href="#koleksiyon" class="hover:text-amber-300 transition">Koleksiyon</a>
+        <a href="#hizmetler" class="hover:text-amber-300 transition">Hizmetler</a>
+        <a href="#randevu" class="hover:text-amber-300 transition">VIP Randevu</a>
+      </nav>
+
+      <a
+        href="#randevu"
+        class="inline-flex items-center justify-center rounded-full border border-amber-300/60 bg-amber-300/10 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.16em] text-amber-200 hover:bg-amber-300 hover:text-emerald-950 transition"
+      >
+        Randevu Al
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden pt-20 pb-24 sm:pt-28 sm:pb-32">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(212,175,55,0.12),_transparent_55%)]"></div>
+    <div class="relative max-w-4xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-emerald-950/60 px-4 py-1.5 text-[11px] uppercase tracking-[0.22em] text-amber-200 mb-7">
+        Kayseri · Pırlanta, Elmas &amp; Özel Tasarım
+      </div>
+
+      <h1 class="font-serif-lux text-4xl sm:text-6xl md:text-7xl font-semibold tracking-tight text-white leading-[1.05]">
+        Zarafetin ve Işıltının <span class="italic text-amber-200">Zamansız</span> Adresi
+      </h1>
+
+      <p class="mt-6 max-w-2xl mx-auto text-sm sm:text-base text-stone-300/90 leading-relaxed font-light">
+        Sertifikalı pırlanta su yolu bileklikler, elmas yüzükler ve kişiye özel tasarım mücevherlerle Kayseri'de nesiller boyu saklanacak anlar yaratıyoruz.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          href="#koleksiyon"
+          class="w-full sm:w-auto inline-flex items-center justify-center rounded-full bg-amber-300 px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-emerald-950 hover:bg-amber-200 transition"
+        >
+          Koleksiyonu Keşfet
+        </a>
+        <a
+          href="#randevu"
+          class="w-full sm:w-auto inline-flex items-center justify-center rounded-full border border-stone-700 px-8 py-3.5 text-xs font-medium uppercase tracking-[0.18em] text-stone-200 hover:border-amber-300/60 hover:text-amber-200 transition"
+        >
+          Özel Sunum Randevusu
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection Showcase (Redesigned Studio Visuals) -->
+  <section id="koleksiyon" class="py-20 border-t border-emerald-900/50 bg-[#081915]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-[11px] uppercase tracking-[0.24em] text-amber-300">Seçkin Parçalar</span>
+        <h2 class="font-serif-lux mt-3 text-3xl sm:text-5xl font-semibold text-white">
+          Özel Koleksiyon Vitrini
+        </h2>
+        <p class="mt-3 text-sm text-stone-400">
+          Her biri ustalıkla işlenmiş pırlanta ve elmas tasarımlarımızla tanışın.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Piece 1 -->
+        <div class="group rounded-2xl border border-emerald-900/70 bg-[#06120f] overflow-hidden hover:border-amber-300/50 transition">
+          <div class="aspect-[4/5] overflow-hidden bg-emerald-950">
+            <img
+              src="./bileklik-yeni.jpg"
+              alt="Pırlanta Su Yolu Bileklik"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+            />
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-amber-300">Su Yolu Koleksiyonu</span>
+            <h3 class="font-serif-lux mt-2 text-2xl font-semibold text-white">Işıltılı Pırlanta Su Yolu</h3>
+            <p class="mt-2 text-xs text-stone-400 leading-relaxed">
+              Kusursuz taş dizilimi ve yüksek berraklıktaki pırlantalarla bileğinizde zamansız bir zarafet.
+            </p>
+          </div>
+        </div>
+
+        <!-- Piece 2 -->
+        <div class="group rounded-2xl border border-emerald-900/70 bg-[#06120f] overflow-hidden hover:border-amber-300/50 transition">
+          <div class="aspect-[4/5] overflow-hidden bg-emerald-950">
+            <img
+              src="./cicek-yuzuk-yeni.jpg"
+              alt="Markiz Kesim Çiçek Formlu Pırlanta Yüzük"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+            />
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-amber-300">Özel Tasarım</span>
+            <h3 class="font-serif-lux mt-2 text-2xl font-semibold text-white">Markiz Çiçek Pırlanta Yüzük</h3>
+            <p class="mt-2 text-xs text-stone-400 leading-relaxed">
+              Doğanın zarafetinden ilham alan markiz kesim pırlantalar ve ince işçilikli sarmal gövde.
+            </p>
+          </div>
+        </div>
+
+        <!-- Piece 3 -->
+        <div class="group rounded-2xl border border-emerald-900/70 bg-[#06120f] overflow-hidden hover:border-amber-300/50 transition">
+          <div class="aspect-[4/5] overflow-hidden bg-emerald-950">
+            <img
+              src="./tasarim-yuzuk-yeni.jpg"
+              alt="Elmas & Rose Altın Detaylı Gösterişli Yüzük"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+            />
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-amber-300">İmza Parça</span>
+            <h3 class="font-serif-lux mt-2 text-2xl font-semibold text-white">Kraliyet Elmas &amp; Pırlanta Yüzük</h3>
+            <p class="mt-2 text-xs text-stone-400 leading-relaxed">
+              Rose altın detaylarla çerçevelenmiş, yoğun taş işçiliğine sahip göz alıcı koleksiyon parçası.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="hizmetler" class="py-20 border-t border-emerald-900/50 bg-[#06120f]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-[11px] uppercase tracking-[0.24em] text-amber-300">Ayrıcalıklarımız</span>
+        <h2 class="font-serif-lux mt-3 text-3xl sm:text-5xl font-semibold text-white">
+          Diamond Studio Hizmetleri
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl border border-emerald-900/70 bg-[#081915] p-6">
+          <div class="text-amber-300 font-serif-lux text-2xl font-bold">01</div>
+          <h3 class="mt-3 text-base font-semibold text-white">Sertifikalı Pırlanta &amp; Tektaş</h3>
+          <p class="mt-2 text-xs text-stone-400 leading-relaxed">
+            Uluslararası sertifikalı tektaş, beştaş ve baget yüzüklerde güvenilir uzman danışmanlığı.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-emerald-900/70 bg-[#081915] p-6">
+          <div class="text-amber-300 font-serif-lux text-2xl font-bold">02</div>
+          <h3 class="mt-3 text-base font-semibold text-white">Elmas &amp; Ziynet Altın</h3>
+          <p class="mt-2 text-xs text-stone-400 leading-relaxed">
+            Geleneksel elmas işçiliğini modern çizgilerle buluşturan özel setler ve ziynet koleksiyonları.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-emerald-900/70 bg-[#081915] p-6">
+          <div class="text-amber-300 font-serif-lux text-2xl font-bold">03</div>
+          <h3 class="mt-3 text-base font-semibold text-white">Kişiye Özel Tasarım</h3>
+          <p class="mt-2 text-xs text-stone-400 leading-relaxed">
+            Hayalinizdeki yüzük, kolye veya bilekliği sizin ölçü ve taş tercihlerinize göre özel üretim.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-emerald-900/70 bg-[#081915] p-6">
+          <div class="text-amber-300 font-serif-lux text-2xl font-bold">04</div>
+          <h3 class="mt-3 text-base font-semibold text-white">Kayseri VIP Mağaza Sunumu</h3>
+          <p class="mt-2 text-xs text-stone-400 leading-relaxed">
+            Özel günleriniz ve evlilik teklifleriniz için mağazamızda birebir randevulu sunum ve bakım hizmeti.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment / WhatsApp Placeholder Section (No real number bound) -->
+  <section id="randevu" class="py-20 border-t border-emerald-900/50 bg-[#081915]">
+    <div class="max-w-xl mx-auto px-6">
+      <div class="text-center mb-10">
+        <span class="text-[11px] uppercase tracking-[0.24em] text-amber-300">Kayseri Showroom</span>
+        <h2 class="font-serif-lux mt-3 text-3xl sm:text-4xl font-semibold text-white">
+          Özel Randevu &amp; Bilgi Talebi
+        </h2>
+        <p class="mt-3 text-xs sm:text-sm text-stone-400">
+          Beğendiğiniz parçaları yakından incelemek için randevu oluşturabilir veya WhatsApp üzerinden hızlıca ulaşabilirsiniz.
+        </p>
+      </div>
+
+      <form onsubmit="handleAppointment(event)" class="rounded-2xl border border-emerald-900/80 bg-[#06120f] p-6 sm:p-8 space-y-5">
+        <div>
+          <label for="custName" class="block text-[11px] uppercase tracking-[0.18em] text-stone-400 mb-2">
+            Adınız Soyadınız
+          </label>
+          <input
+            id="custName"
+            type="text"
+            required
+            placeholder="Örn. Ayşe Yılmaz"
+            class="w-full rounded-xl border border-emerald-900 bg-[#0b201b] px-4 py-3 text-sm text-white placeholder-stone-500 focus:border-amber-300 focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="piece" class="block text-[11px] uppercase tracking-[0.18em] text-stone-400 mb-2">
+            İlgilendiğiniz Koleksiyon
+          </label>
+          <select
+            id="piece"
+            class="w-full rounded-xl border border-emerald-900 bg-[#0b201b] px-4 py-3 text-sm text-white focus:border-amber-300 focus:outline-none"
+          >
+            <option>Pırlanta Su Yolu Bileklik</option>
+            <option>Markiz Çiçek Pırlanta Yüzük</option>
+            <option>Kraliyet Elmas &amp; Pırlanta Yüzük</option>
+            <option>Özel Tasarım / Tektaş Danışmanlığı</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="visitNote" class="block text-[11px] uppercase tracking-[0.18em] text-stone-400 mb-2">
+            Tercih Ettiğiniz Gün / Notunuz
+          </label>
+          <input
+            id="visitNote"
+            type="text"
+            placeholder="Örn. Cumartesi 15:00"
+            class="w-full rounded-xl border border-emerald-900 bg-[#0b201b] px-4 py-3 text-sm text-white placeholder-stone-500 focus:border-amber-300 focus:outline-none"
+          />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <button
+            type="submit"
+            class="w-full rounded-full bg-amber-300 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-emerald-950 hover:bg-amber-200 transition"
+          >
+            Randevu Talebi Oluştur
+          </button>
+
+          <button
+            type="button"
+            onclick="showWhatsAppDemoNote()"
+            class="w-full rounded-full border border-emerald-700 bg-emerald-900/40 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-emerald-200 hover:bg-emerald-800/60 transition"
+          >
+            WhatsApp Randevu (Demo)
+          </button>
+        </div>
+
+        <div id="demo-feedback" class="hidden rounded-xl border border-amber-300/30 bg-amber-300/10 p-3.5 text-center text-xs text-amber-200"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-emerald-900/60 py-8 text-center text-xs text-stone-500 px-6">
+    <p>© 2026 Diamond Studio × Mehmet Soyal Kuyumculuk · Kayseri</p>
+    <p class="mt-1.5 text-[11px] text-stone-600">
+      Bu sayfa <a href="https://www.verocraftdigital.com/" class="text-amber-300/80 hover:underline">VeroCraft Digital</a> tarafından özel konsept önizlemesi olarak hazırlanmıştır.
+    </p>
+  </footer>
+
+  <script>
+    function handleAppointment(e) {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const piece = document.getElementById("piece").value;
+      const box = document.getElementById("demo-feedback");
+      box.textContent = `Teşekkürler ${name}! "${piece}" için demo randevu talebiniz önizleme modunda kaydedildi.`;
+      box.classList.remove("hidden");
+    }
+
+    function showWhatsAppDemoNote() {
+      const box = document.getElementById("demo-feedback");
+      box.textContent = "WhatsApp Randevu Butonu (Demo): Onayınızla birlikte mağazanızın gerçek WhatsApp hattına tek tıkla bağlanacaktır.";
+      box.classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
